@@ -1,0 +1,8 @@
+print("jelou")
+nombre = input("como te llamas? ")
+print ("mucho gusto", nombre)
+print ("que edad tienes? ")
+edad = input ()
+print ("perfecto ",nombre, " entonces tienes ",edad," años")
+ciudad = input(f"y donde vives { nombre}?")
+print ("entonces", nombre, "tienes", edad, "años y vives en", ciudad)
